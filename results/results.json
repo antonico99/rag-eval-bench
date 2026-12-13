@@ -1,0 +1,810 @@
+{
+  "dataset": {
+    "name": "northwind_synth",
+    "docs": 24,
+    "queries": 48
+  },
+  "ks": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "systems": {
+    "bm25": {
+      "metrics": {
+        "recall@1": 0.75,
+        "recall@3": 0.7917,
+        "recall@5": 0.8333,
+        "recall@10": 0.8333,
+        "mrr@1": 0.75,
+        "mrr@3": 0.7708,
+        "mrr@5": 0.7802,
+        "mrr@10": 0.7802,
+        "ndcg@1": 0.75,
+        "ndcg@3": 0.7763,
+        "ndcg@5": 0.7933,
+        "ndcg@10": 0.7933
+      },
+      "by_type": {
+        "lexical": {
+          "recall@1": 0.9167,
+          "recall@3": 0.9583,
+          "recall@5": 0.9583,
+          "recall@10": 0.9583,
+          "mrr@1": 0.9167,
+          "mrr@3": 0.9375,
+          "mrr@5": 0.9375,
+          "mrr@10": 0.9375,
+          "ndcg@1": 0.9167,
+          "ndcg@3": 0.943,
+          "ndcg@5": 0.943,
+          "ndcg@10": 0.943
+        },
+        "paraphrase": {
+          "recall@1": 0.5833,
+          "recall@3": 0.625,
+          "recall@5": 0.7083,
+          "recall@10": 0.7083,
+          "mrr@1": 0.5833,
+          "mrr@3": 0.6042,
+          "mrr@5": 0.6229,
+          "mrr@10": 0.6229,
+          "ndcg@1": 0.5833,
+          "ndcg@3": 0.6096,
+          "ndcg@5": 0.6437,
+          "ndcg@10": 0.6437
+        }
+      },
+      "latency_ms": {
+        "index": 0.27,
+        "search_p50": 0.006,
+        "search_p95": 0.011
+      },
+      "failures": [
+        {
+          "query_id": "q11",
+          "query": "How often is my laptop replaced?",
+          "relevant": [
+            "d06"
+          ],
+          "top3": [
+            "d19"
+          ],
+          "type": "lexical"
+        },
+        {
+          "query_id": "q16",
+          "query": "What do I need to move up to a more senior position?",
+          "relevant": [
+            "d08"
+          ],
+          "top3": [
+            "d14",
+            "d20",
+            "d23"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q18",
+          "query": "When do pay raises get decided each year?",
+          "relevant": [
+            "d09"
+          ],
+          "top3": [
+            "d11",
+            "d02",
+            "d01"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q20",
+          "query": "Retirement savings: when am I signed up automatically?",
+          "relevant": [
+            "d10"
+          ],
+          "top3": [
+            "d20",
+            "d23",
+            "d04"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q22",
+          "query": "Will the company pay for me to attend a conference, and what if I quit soon afterwards?",
+          "relevant": [
+            "d11"
+          ],
+          "top3": [
+            "d02",
+            "d09",
+            "d10"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q24",
+          "query": "Who helps a new hire settle in and when are the trial period meetings?",
+          "relevant": [
+            "d12"
+          ],
+          "top3": [
+            "d18",
+            "d24"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q26",
+          "query": "Is there a way to flag misconduct without giving my name?",
+          "relevant": [
+            "d13"
+          ],
+          "top3": [],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q30",
+          "query": "I received a suspicious email asking for my login. Where do I send it?",
+          "relevant": [
+            "d15"
+          ],
+          "top3": [],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q36",
+          "query": "How long must I stay after quitting before my final day?",
+          "relevant": [
+            "d18"
+          ],
+          "top3": [
+            "d19",
+            "d12",
+            "d05"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q40",
+          "query": "Can I expense wine at a business dinner?",
+          "relevant": [
+            "d20"
+          ],
+          "top3": [
+            "d21",
+            "d05"
+          ],
+          "type": "paraphrase"
+        }
+      ]
+    },
+    "bm25-stem": {
+      "metrics": {
+        "recall@1": 0.7292,
+        "recall@3": 0.8125,
+        "recall@5": 0.8333,
+        "recall@10": 0.875,
+        "mrr@1": 0.7292,
+        "mrr@3": 0.7674,
+        "mrr@5": 0.7726,
+        "mrr@10": 0.7786,
+        "ndcg@1": 0.7292,
+        "ndcg@3": 0.779,
+        "ndcg@5": 0.788,
+        "ndcg@10": 0.802
+      },
+      "by_type": {
+        "lexical": {
+          "recall@1": 0.9583,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr@1": 0.9583,
+          "mrr@3": 0.9792,
+          "mrr@5": 0.9792,
+          "mrr@10": 0.9792,
+          "ndcg@1": 0.9583,
+          "ndcg@3": 0.9846,
+          "ndcg@5": 0.9846,
+          "ndcg@10": 0.9846
+        },
+        "paraphrase": {
+          "recall@1": 0.5,
+          "recall@3": 0.625,
+          "recall@5": 0.6667,
+          "recall@10": 0.75,
+          "mrr@1": 0.5,
+          "mrr@3": 0.5556,
+          "mrr@5": 0.566,
+          "mrr@10": 0.5781,
+          "ndcg@1": 0.5,
+          "ndcg@3": 0.5734,
+          "ndcg@5": 0.5914,
+          "ndcg@10": 0.6193
+        }
+      },
+      "latency_ms": {
+        "index": 0.35,
+        "search_p50": 0.008,
+        "search_p95": 0.013
+      },
+      "failures": [
+        {
+          "query_id": "q06",
+          "query": "How many weeks off do new mothers and fathers get after a baby arrives?",
+          "relevant": [
+            "d03"
+          ],
+          "top3": [
+            "d19",
+            "d17",
+            "d16"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q12",
+          "query": "My computer was stolen on the train, what should I do?",
+          "relevant": [
+            "d06"
+          ],
+          "top3": [
+            "d11",
+            "d15",
+            "d06"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q16",
+          "query": "What do I need to move up to a more senior position?",
+          "relevant": [
+            "d08"
+          ],
+          "top3": [
+            "d14",
+            "d20",
+            "d23"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q18",
+          "query": "When do pay raises get decided each year?",
+          "relevant": [
+            "d09"
+          ],
+          "top3": [
+            "d11",
+            "d13",
+            "d10"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q20",
+          "query": "Retirement savings: when am I signed up automatically?",
+          "relevant": [
+            "d10"
+          ],
+          "top3": [
+            "d20",
+            "d23",
+            "d04"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q22",
+          "query": "Will the company pay for me to attend a conference, and what if I quit soon afterwards?",
+          "relevant": [
+            "d11"
+          ],
+          "top3": [
+            "d10",
+            "d02",
+            "d09"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q24",
+          "query": "Who helps a new hire settle in and when are the trial period meetings?",
+          "relevant": [
+            "d12"
+          ],
+          "top3": [
+            "d18",
+            "d24"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q26",
+          "query": "Is there a way to flag misconduct without giving my name?",
+          "relevant": [
+            "d13"
+          ],
+          "top3": [],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q36",
+          "query": "How long must I stay after quitting before my final day?",
+          "relevant": [
+            "d18"
+          ],
+          "top3": [
+            "d19",
+            "d05",
+            "d02"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q40",
+          "query": "Can I expense wine at a business dinner?",
+          "relevant": [
+            "d20"
+          ],
+          "top3": [
+            "d21",
+            "d05"
+          ],
+          "type": "paraphrase"
+        }
+      ]
+    },
+    "tfidf": {
+      "metrics": {
+        "recall@1": 0.7292,
+        "recall@3": 0.7917,
+        "recall@5": 0.8333,
+        "recall@10": 0.8333,
+        "mrr@1": 0.7292,
+        "mrr@3": 0.7569,
+        "mrr@5": 0.7663,
+        "mrr@10": 0.7663,
+        "ndcg@1": 0.7292,
+        "ndcg@3": 0.7659,
+        "ndcg@5": 0.7829,
+        "ndcg@10": 0.7829
+      },
+      "by_type": {
+        "lexical": {
+          "recall@1": 0.9167,
+          "recall@3": 0.9583,
+          "recall@5": 0.9583,
+          "recall@10": 0.9583,
+          "mrr@1": 0.9167,
+          "mrr@3": 0.9375,
+          "mrr@5": 0.9375,
+          "mrr@10": 0.9375,
+          "ndcg@1": 0.9167,
+          "ndcg@3": 0.943,
+          "ndcg@5": 0.943,
+          "ndcg@10": 0.943
+        },
+        "paraphrase": {
+          "recall@1": 0.5417,
+          "recall@3": 0.625,
+          "recall@5": 0.7083,
+          "recall@10": 0.7083,
+          "mrr@1": 0.5417,
+          "mrr@3": 0.5764,
+          "mrr@5": 0.5951,
+          "mrr@10": 0.5951,
+          "ndcg@1": 0.5417,
+          "ndcg@3": 0.5888,
+          "ndcg@5": 0.6229,
+          "ndcg@10": 0.6229
+        }
+      },
+      "latency_ms": {
+        "index": 0.57,
+        "search_p50": 0.007,
+        "search_p95": 0.011
+      },
+      "failures": [
+        {
+          "query_id": "q11",
+          "query": "How often is my laptop replaced?",
+          "relevant": [
+            "d06"
+          ],
+          "top3": [
+            "d19"
+          ],
+          "type": "lexical"
+        },
+        {
+          "query_id": "q16",
+          "query": "What do I need to move up to a more senior position?",
+          "relevant": [
+            "d08"
+          ],
+          "top3": [
+            "d14",
+            "d20",
+            "d23"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q18",
+          "query": "When do pay raises get decided each year?",
+          "relevant": [
+            "d09"
+          ],
+          "top3": [
+            "d11",
+            "d02",
+            "d01"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q20",
+          "query": "Retirement savings: when am I signed up automatically?",
+          "relevant": [
+            "d10"
+          ],
+          "top3": [
+            "d20",
+            "d23",
+            "d01"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q22",
+          "query": "Will the company pay for me to attend a conference, and what if I quit soon afterwards?",
+          "relevant": [
+            "d11"
+          ],
+          "top3": [
+            "d02",
+            "d09",
+            "d10"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q24",
+          "query": "Who helps a new hire settle in and when are the trial period meetings?",
+          "relevant": [
+            "d12"
+          ],
+          "top3": [
+            "d18",
+            "d24"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q26",
+          "query": "Is there a way to flag misconduct without giving my name?",
+          "relevant": [
+            "d13"
+          ],
+          "top3": [],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q30",
+          "query": "I received a suspicious email asking for my login. Where do I send it?",
+          "relevant": [
+            "d15"
+          ],
+          "top3": [],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q34",
+          "query": "Do we get Christmas Eve and New Year's Eve off?",
+          "relevant": [
+            "d17"
+          ],
+          "top3": [
+            "d02",
+            "d16",
+            "d17"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q36",
+          "query": "How long must I stay after quitting before my final day?",
+          "relevant": [
+            "d18"
+          ],
+          "top3": [
+            "d12",
+            "d19",
+            "d05"
+          ],
+          "type": "paraphrase"
+        }
+      ]
+    },
+    "tfidf-char": {
+      "metrics": {
+        "recall@1": 0.7917,
+        "recall@3": 0.8958,
+        "recall@5": 0.9375,
+        "recall@10": 1.0,
+        "mrr@1": 0.7917,
+        "mrr@3": 0.8403,
+        "mrr@5": 0.8497,
+        "mrr@10": 0.8596,
+        "ndcg@1": 0.7917,
+        "ndcg@3": 0.8547,
+        "ndcg@5": 0.8717,
+        "ndcg@10": 0.8935
+      },
+      "by_type": {
+        "lexical": {
+          "recall@1": 0.9583,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr@1": 0.9583,
+          "mrr@3": 0.9792,
+          "mrr@5": 0.9792,
+          "mrr@10": 0.9792,
+          "ndcg@1": 0.9583,
+          "ndcg@3": 0.9846,
+          "ndcg@5": 0.9846,
+          "ndcg@10": 0.9846
+        },
+        "paraphrase": {
+          "recall@1": 0.625,
+          "recall@3": 0.7917,
+          "recall@5": 0.875,
+          "recall@10": 1.0,
+          "mrr@1": 0.625,
+          "mrr@3": 0.7014,
+          "mrr@5": 0.7201,
+          "mrr@10": 0.74,
+          "ndcg@1": 0.625,
+          "ndcg@3": 0.7247,
+          "ndcg@5": 0.7588,
+          "ndcg@10": 0.8023
+        }
+      },
+      "latency_ms": {
+        "index": 5.38,
+        "search_p50": 0.047,
+        "search_p95": 0.068
+      },
+      "failures": [
+        {
+          "query_id": "q16",
+          "query": "What do I need to move up to a more senior position?",
+          "relevant": [
+            "d08"
+          ],
+          "top3": [
+            "d14",
+            "d04",
+            "d01"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q18",
+          "query": "When do pay raises get decided each year?",
+          "relevant": [
+            "d09"
+          ],
+          "top3": [
+            "d11",
+            "d23",
+            "d01"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q24",
+          "query": "Who helps a new hire settle in and when are the trial period meetings?",
+          "relevant": [
+            "d12"
+          ],
+          "top3": [
+            "d18",
+            "d24",
+            "d19"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q34",
+          "query": "Do we get Christmas Eve and New Year's Eve off?",
+          "relevant": [
+            "d17"
+          ],
+          "top3": [
+            "d11",
+            "d01",
+            "d06"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q36",
+          "query": "How long must I stay after quitting before my final day?",
+          "relevant": [
+            "d18"
+          ],
+          "top3": [
+            "d19",
+            "d12",
+            "d02"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q48",
+          "query": "I recommended a friend who got hired. What do I receive and when?",
+          "relevant": [
+            "d24"
+          ],
+          "top3": [
+            "d03",
+            "d01",
+            "d24"
+          ],
+          "type": "paraphrase"
+        }
+      ]
+    },
+    "hybrid-rrf": {
+      "metrics": {
+        "recall@1": 0.7708,
+        "recall@3": 0.875,
+        "recall@5": 0.9375,
+        "recall@10": 1.0,
+        "mrr@1": 0.7708,
+        "mrr@3": 0.8194,
+        "mrr@5": 0.8319,
+        "mrr@10": 0.8415,
+        "ndcg@1": 0.7708,
+        "ndcg@3": 0.8338,
+        "ndcg@5": 0.858,
+        "ndcg@10": 0.8794
+      },
+      "by_type": {
+        "lexical": {
+          "recall@1": 0.9583,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "recall@10": 1.0,
+          "mrr@1": 0.9583,
+          "mrr@3": 0.9792,
+          "mrr@5": 0.9792,
+          "mrr@10": 0.9792,
+          "ndcg@1": 0.9583,
+          "ndcg@3": 0.9846,
+          "ndcg@5": 0.9846,
+          "ndcg@10": 0.9846
+        },
+        "paraphrase": {
+          "recall@1": 0.5833,
+          "recall@3": 0.75,
+          "recall@5": 0.875,
+          "recall@10": 1.0,
+          "mrr@1": 0.5833,
+          "mrr@3": 0.6597,
+          "mrr@5": 0.6847,
+          "mrr@10": 0.7038,
+          "ndcg@1": 0.5833,
+          "ndcg@3": 0.683,
+          "ndcg@5": 0.7314,
+          "ndcg@10": 0.7742
+        }
+      },
+      "latency_ms": {
+        "index": 6.29,
+        "search_p50": 0.063,
+        "search_p95": 0.09
+      },
+      "failures": [
+        {
+          "query_id": "q16",
+          "query": "What do I need to move up to a more senior position?",
+          "relevant": [
+            "d08"
+          ],
+          "top3": [
+            "d14",
+            "d04",
+            "d01"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q18",
+          "query": "When do pay raises get decided each year?",
+          "relevant": [
+            "d09"
+          ],
+          "top3": [
+            "d11",
+            "d13",
+            "d01"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q20",
+          "query": "Retirement savings: when am I signed up automatically?",
+          "relevant": [
+            "d10"
+          ],
+          "top3": [
+            "d20",
+            "d23",
+            "d04"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q22",
+          "query": "Will the company pay for me to attend a conference, and what if I quit soon afterwards?",
+          "relevant": [
+            "d11"
+          ],
+          "top3": [
+            "d10",
+            "d09",
+            "d02"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q24",
+          "query": "Who helps a new hire settle in and when are the trial period meetings?",
+          "relevant": [
+            "d12"
+          ],
+          "top3": [
+            "d18",
+            "d24",
+            "d19"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q36",
+          "query": "How long must I stay after quitting before my final day?",
+          "relevant": [
+            "d18"
+          ],
+          "top3": [
+            "d19",
+            "d12",
+            "d02"
+          ],
+          "type": "paraphrase"
+        },
+        {
+          "query_id": "q40",
+          "query": "Can I expense wine at a business dinner?",
+          "relevant": [
+            "d20"
+          ],
+          "top3": [
+            "d21",
+            "d05",
+            "d20"
+          ],
+          "type": "paraphrase"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test-and-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: ruff check .
+      - run: pytest -q
+      # Re-run the benchmark and fail the build if retrieval quality regressed.
+      - run: ragbench run --out results-ci
+      - run: ragbench gate --results results-ci/results.json --baseline results/baseline.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: benchmark-results
+          path: results-ci/

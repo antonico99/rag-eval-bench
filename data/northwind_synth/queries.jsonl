@@ -1,0 +1,48 @@
+{"_id": "q01", "text": "How many days of annual vacation do I get?", "type": "lexical"}
+{"_id": "q02", "text": "What's my holiday allowance and can leftover days be carried into next year?", "type": "paraphrase"}
+{"_id": "q03", "text": "Do I need a doctor's certificate for sick leave?", "type": "lexical"}
+{"_id": "q04", "text": "I'm unwell and can't come in. Who do I tell and when is a note from my physician needed?", "type": "paraphrase"}
+{"_id": "q05", "text": "How long is parental leave?", "type": "lexical"}
+{"_id": "q06", "text": "How many weeks off do new mothers and fathers get after a baby arrives?", "type": "paraphrase"}
+{"_id": "q07", "text": "How many days per week can I work remotely?", "type": "lexical"}
+{"_id": "q08", "text": "Can I work from my living room and is there money for a home desk?", "type": "paraphrase"}
+{"_id": "q09", "text": "What are the rules for booking flights for business travel?", "type": "lexical"}
+{"_id": "q10", "text": "Which cabin class am I allowed on a short trip and how soon must I hand in my receipts?", "type": "paraphrase"}
+{"_id": "q11", "text": "How often is my laptop replaced?", "type": "lexical"}
+{"_id": "q12", "text": "My computer was stolen on the train, what should I do?", "type": "paraphrase"}
+{"_id": "q13", "text": "When are performance reviews held?", "type": "lexical"}
+{"_id": "q14", "text": "How often does my manager evaluate my work and what is the grading scale?", "type": "paraphrase"}
+{"_id": "q15", "text": "How long before I'm eligible for a promotion?", "type": "lexical"}
+{"_id": "q16", "text": "What do I need to move up to a more senior position?", "type": "paraphrase"}
+{"_id": "q17", "text": "When is the annual bonus paid?", "type": "lexical"}
+{"_id": "q18", "text": "When do pay raises get decided each year?", "type": "paraphrase"}
+{"_id": "q19", "text": "How much does the employer contribute to the pension?", "type": "lexical"}
+{"_id": "q20", "text": "Retirement savings: when am I signed up automatically?", "type": "paraphrase"}
+{"_id": "q21", "text": "What is the annual training budget?", "type": "lexical"}
+{"_id": "q22", "text": "Will the company pay for me to attend a conference, and what if I quit soon afterwards?", "type": "paraphrase"}
+{"_id": "q23", "text": "What happens during the first week of onboarding?", "type": "lexical"}
+{"_id": "q24", "text": "Who helps a new hire settle in and when are the trial period meetings?", "type": "paraphrase"}
+{"_id": "q25", "text": "How do I report harassment?", "type": "lexical"}
+{"_id": "q26", "text": "Is there a way to flag misconduct without giving my name?", "type": "paraphrase"}
+{"_id": "q27", "text": "How fast must a data breach be reported?", "type": "lexical"}
+{"_id": "q28", "text": "Who is allowed to look at employee personal information under privacy law?", "type": "paraphrase"}
+{"_id": "q29", "text": "Is multi-factor authentication required?", "type": "lexical"}
+{"_id": "q30", "text": "I received a suspicious email asking for my login. Where do I send it?", "type": "paraphrase"}
+{"_id": "q31", "text": "How is overtime compensated?", "type": "lexical"}
+{"_id": "q32", "text": "What is the standard weekly workload and do extra hours earn time off?", "type": "paraphrase"}
+{"_id": "q33", "text": "Which public holidays does the company observe?", "type": "lexical"}
+{"_id": "q34", "text": "Do we get Christmas Eve and New Year's Eve off?", "type": "paraphrase"}
+{"_id": "q35", "text": "What is the notice period for resignation?", "type": "lexical"}
+{"_id": "q36", "text": "How long must I stay after quitting before my final day?", "type": "paraphrase"}
+{"_id": "q37", "text": "What do I need to return when I leave the company?", "type": "lexical"}
+{"_id": "q38", "text": "When does my system access end and when do I get my last pay slip?", "type": "paraphrase"}
+{"_id": "q39", "text": "What is the limit for client meal expenses?", "type": "lexical"}
+{"_id": "q40", "text": "Can I expense wine at a business dinner?", "type": "paraphrase"}
+{"_id": "q41", "text": "Do I need approval for secondary employment?", "type": "lexical"}
+{"_id": "q42", "text": "I want to start a side business. Do I have to tell the company?", "type": "paraphrase"}
+{"_id": "q43", "text": "How do I apply for a sabbatical?", "type": "lexical"}
+{"_id": "q44", "text": "Can I take a few months of unpaid time off after many years here?", "type": "paraphrase"}
+{"_id": "q45", "text": "Is there a gym subsidy?", "type": "lexical"}
+{"_id": "q46", "text": "Does the company offer confidential counselling?", "type": "paraphrase"}
+{"_id": "q47", "text": "How much is the employee referral bonus?", "type": "lexical"}
+{"_id": "q48", "text": "I recommended a friend who got hired. What do I receive and when?", "type": "paraphrase"}
